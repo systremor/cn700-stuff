@@ -7,7 +7,7 @@ Plenty of old thin clients are based on VIA chipsets and/or CPUs. Their lack of 
 
 We've already seen that with the HP T5x00/T5x10 series; check the prices in Europe and you'll know what I mean :)
 
-But here's a problem: some of them, which are based on the CN700 chipset, suffer from an issue in combination with the only driver package VIA released for the CN700 on Win98 officially, where after installing it, you'll be greeted with a black screen, a broken resolution/refresh rate combo, major graphical glitches, or even both.
+But here's a problem: some of them, which are based on the CN700 chipset, suffer from an issue in combination with the only driver package VIA released for the CN700 on Win98 officially, where after installing it, you'll be greeted with a black screen, a broken resolution/refresh rate combo, major graphical glitches, or even all of the symptoms combined.
 
 VOGONS concluded that this is a "quirkiness" of the boards and thin clients that aren't VIA EPIA, so it turns out all of these affected thin clients are essentially e-waste, right?
 
@@ -20,6 +20,8 @@ It turns out that some of these boards and thin clients (might be newer ones, mi
 However, if you take the good VBIOS (from Wyse Vx0), transplant it into a BIOS dump and flash the modified dump back... it works!
 
 ### Contents
+
+**This applies for thin clients using Award/Phoenix 6.00PG BIOS.**
 
 In the Clientron U700 archive, you will find the two BIOS dumps I dumped: a newer one and an older one. For the newer one, I created a modded VBIOS version, as well as one with unlocked BIOS settings on top of that (modbin6).
 
